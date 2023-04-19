@@ -12,5 +12,7 @@ Components:
  Mounts
  Base Frame
  Screws & Bolts
-blob:https://web.whatsapp.com/4b2c700a-1153-4ace-8a39-bf18663e6fa3[blob:https://web.whatsapp.com/4b2c700a-1153-4ace-8a39-bf18663e6fa3]
+
+
+
 
