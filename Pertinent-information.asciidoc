@@ -12,8 +12,9 @@ Components:
  Mounts
  Base Frame
  Screws & Bolts
-|SL.NO|ROLL.NO|NAME|USN|
-|-----|-------|----|---|
+
+|SLNO|ROLLNO|NAME|USN|
+|----|------|----|---|
 |1|802|Saisatwik|01fe22bcs027|
 |2|827|Shrutipriya Deshpande|01fe22bec112|
 |3|841|Vinayak Ganjihal|01fe22bec126|
