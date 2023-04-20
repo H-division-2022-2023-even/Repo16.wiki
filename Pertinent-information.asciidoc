@@ -13,16 +13,11 @@ Components:
  Base Frame
  Screws & Bolts
 
-|SL.NO|ROLL.NO|NAME|USN|
-|-----|-------|----|---|
-|1|802|Saisatwik|01fe22bcs027|
-|2|827|Shrutipriya Deshpande|01fe22bec112|
-|3|841|Vinayak Ganjihal|01fe22bec126|
-|4|857|Sakshata B K|01fe22bec143|
-|5|851|Shrinivas Desai|01fe22bec137|
 
 image::https://nevonprojects.com/wp-content/uploads/2018/12/Box-shifter-mechanisam-2-sm.jpg[https://nevonprojects.com/wp-content/uploads/2018/12/Box-shifter-mechanisam-2-sm.jpg]
 
+|**Sl.no**||**Name**||**Electrical**||**Mechanical**||**Mechanism**||**Links**|
+|-----||----||----------||----------||---------||-----|
 
 
 
