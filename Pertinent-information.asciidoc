@@ -16,8 +16,8 @@ Components:
 
 image::https://nevonprojects.com/wp-content/uploads/2018/12/Box-shifter-mechanisam-2-sm.jpg[https://nevonprojects.com/wp-content/uploads/2018/12/Box-shifter-mechanisam-2-sm.jpg]
 
-|**Sl.no**||**Name**||**Electrical**||**Mechanical**||**Mechanism**||**Links**|
-|-----||----||----------||----------||---------||-----|
+|**Sl.no**|**Name**|**Electrical**|**Mechanical**|**Mechanism**|**Links**|
+|-----|----|----------|----------|---------|-----|
 
 
 
