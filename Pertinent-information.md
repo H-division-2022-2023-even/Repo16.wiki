@@ -19,7 +19,11 @@ image::https://nevonprojects.com/wp-content/uploads/2018/12/Box-shifter-mechanis
 |Sl.no|Name|Electrical components|Mechanical components|Mechanism|Links|
 |-----|----|----------|----------|---------|-----|
 |1|Saisatwik|Sensors, Actuators, Motors, Microcontrollers, Printed circuit boards, wiring and connectors| conveyor belt, loading platforms, Sorting mechanism, Lift mechanism, Structural frame, Gears and pulleys, Bearings, Lubricants| box shifter machine is a type of conveyor system that is designed to move boxes or other objects from one location to another. The machine consists of a series of mechanical and electrical components that work together to transport boxes along a conveyor belt. The mechanism of a box shifter machine is designed to be efficient, reliable, and automated, allowing boxes to be moved quickly and accurately from one location to another with minimal human intervention.|https://youtu.be/6loI_6vP4yo https://youtu.be/wuNVKkwlFCs|
-|2|shrinivas|DC motors,hilium board,dc battery,wires |mild steel,wood,bearings|This is mainy used for transporting boxes automatically .It is driven through the main battery supply. The principle of box moving is to change circulatory motion or cycling motion of the DC motion into translator motion with the help of levers and linkages through the metal connecting rods
+|2|shrinivas|DC motors,hilium board,dc battery,wires |mild steel,wood,bearings|This is mainy used for transporting boxes automatically .It is driven through the main battery supply. The principle of box moving is to change circulatory motion or cycling motion of the DC motion into translator motion with the help of levers and linkages through the metal connecting rods.|https://www.ijert.org/box-transfer-mechanism-through-kinematic-link|
+
+
+
+
 
 
 
