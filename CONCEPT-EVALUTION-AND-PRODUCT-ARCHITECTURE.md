@@ -1,2 +1,3 @@
 
-|objectives|weights|
+|**objectives**|**weights**|
+|----|----|
