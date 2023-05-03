@@ -9,6 +9,6 @@
 
 |**Design objectives**|**Weights**|**Design1**|**Design2**|**Design3**|**Design4**|
 |----|----|----|----|----|----|
-|User friendly|7| | | |DATUM|
-|Portability|8| | | |DATUM|
-|Cost|8| | | |DATUM|
+|User friendly|7|+|0 |0 |DATUM|
+|Portability|8| 0| 0| 0|DATUM|
+|Cost|8| 0|0 |0 |DATUM|
