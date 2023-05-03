@@ -3,7 +3,7 @@
 |----|----|
 |User friendly|7|
 |Portability|8|
-|Cost|8|
+|Cost efficient|8|
 |    |   |
 |    |   |
 
@@ -11,4 +11,4 @@
 |----|----|----|----|----|----|
 |User friendly|7|+|0 |0 |DATUM|
 |Portability|8| 0| 0| 0|DATUM|
-|Cost|8| 0|0 |0 |DATUM|
+|Cost efficient|8| 0|0 |0 |DATUM|
