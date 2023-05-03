@@ -15,5 +15,5 @@
 |The machine should be User friendly|7|+|0 |0 |DATUM|
 |The machine should be Portability|8| 0| 0| 0|DATUM|
 |The machine should be Cost efficient|8| 0|0 |0 |DATUM|
-|The machine should be automatic|8|0|4|DATUM|
-|The machine should be |8|0|4|DATUM|
+|The machine should be automatic|8|0|4|5|DATUM|
+|The machine should be |8|0|4|5|DATUM|
