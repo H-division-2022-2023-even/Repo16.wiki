@@ -19,6 +19,9 @@
 |The machine should be |8|0|4|5|DATUM|
 |Score(+)|  |  |  |  |   |
 |Score(-)|  |  |  |  |   |
+|Total|  |  |  |  |   |
+
+
 
 
 
