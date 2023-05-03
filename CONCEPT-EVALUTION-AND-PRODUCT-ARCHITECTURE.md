@@ -2,11 +2,11 @@
 
 |**S.no**|**objectives**|**weights**|
 |----|----|----|
-|1|User friendly|7|
-|2|Portability|8|
-|3|Cost efficient|8|
-|4|    |   |
-|5|    |   |
+|1|The machine should be User friendly|7|
+|2|The machine should be Portability|8|
+|3|The machine should be Cost efficient|8|
+|4|The machine should be automatic| 8  |
+|5|The machine should be  | 9  |
 
 |**Design objectives**|**Weights**|**Design1**|**Design2**|**Design3**|**Design4**|
 |----|----|----|----|----|----|
