@@ -1,1 +1,2 @@
-GBHJHYJEEEEEF
+
+|objectives|weights|
