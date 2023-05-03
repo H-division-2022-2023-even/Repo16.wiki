@@ -1,6 +1,6 @@
-Assign weight to the objectives
+# Assign weight to the objectives
 
-|**S,no**|**objectives**|**weights**|
+|**S.no**|**objectives**|**weights**|
 |----|----|----|
 |1|User friendly|7|
 |2|Portability|8|
