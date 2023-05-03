@@ -1,3 +1,4 @@
+Assign weight to the objectives
 
 |**objectives**|**weights**|
 |----|----|
