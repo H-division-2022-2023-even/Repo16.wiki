@@ -1,12 +1,12 @@
 Assign weight to the objectives
 
-|**objectives**|**weights**|
-|----|----|
-|User friendly|7|
-|Portability|8|
-|Cost efficient|8|
-|    |   |
-|    |   |
+|**S,no**|**objectives**|**weights**|
+|----|----|----|
+|1|User friendly|7|
+|2|Portability|8|
+|3|Cost efficient|8|
+|4|    |   |
+|5|    |   |
 
 |**Design objectives**|**Weights**|**Design1**|**Design2**|**Design3**|**Design4**|
 |----|----|----|----|----|----|
