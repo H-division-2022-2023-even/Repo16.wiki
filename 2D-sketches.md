@@ -1,5 +1,11 @@
 # stamping machine
-![IMG-20230605-WA0001](https://github.com/H-division-2022-2023-even/Repo16/assets/130589486/4be9e386-0f21-4aba-bf0c-da64512c05d9)
+![IMG-20230605-WA0001](https://github.com/H-division-2022-2023-even/Repo16/assets/130589486/4be9e386-0f21-4aba-bf0c-da64512c05d9)\
+ Base of stamp machine ->l=40 cm b=30 cm h=3cm\
+ Strips for links->l=15 cm b=3 cm h=0.5cm\
+ Strips for links->l=7 cm b=3 cm h=0.5cm \
+ Nuts and bolts -> dia =3 mm ,l=25 mm\
+ stamp pad-> l=6 cm b=2 cm h=1 cm
+
 # Lifting unit
 ![20230608_081130](https://github.com/H-division-2022-2023-even/Repo16/assets/130589486/97e3de0b-bff8-4dd4-ae43-599f32532f95)
 # main system
